@@ -1,7 +1,9 @@
 ## Introduction
-This is a guide to use the T1C-Js client for GCL (Generic Connector Library). 
-Trust1Connector is a product of Trust1Team in order to facilitate browser independent hardware communication from a web application with an unmanaged device.
-The web application serves as a mediator in order to implement business flows. A web application stays in control for service requests towards a central back-end, and service requests with an unmanaged device. 
+Trust1Connector is a product of Trust1Team in order to facilitate browser independent hardware communication from a web application with an unmanaged device. 
+You don't need any browser plugins in order to communicate with hardware peripherals of remote and unmanaged devices.
+For example, read smart cards from your web application without worrying about browser dependencies.
+
+The web application, in this architecture, serves as a mediator in order to implement business flows. A web application stays in control for service requests towards a central back-end, and service requests with an unmanaged device. 
 The Trust1Connector consists of:
 - GCL (Generic Connector Library): an one-time installer for OSX, Windows, Linux
 - T1C-DS (Distribution Service for GCL): a secured back-end in order to distribute and manage running GCL instances
